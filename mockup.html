@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KissVid - Magic AI Romance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="mockup.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="ambient-glow"></div>
+    <div class="ambient-glow-2"></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">KissVid<span class="dot">.</span></a>
+            <div class="nav-links">
+                <a href="#showcase">Examples</a>
+                <a href="#generator">Create</a>
+                <a href="#pricing">Pricing</a>
+            </div>
+            <div class="nav-actions">
+                <div class="lang-switch">
+                    <span class="active">RU</span>
+                    <span>EN</span>
+                </div>
+                <button class="btn btn-sm btn-outline">Sign In</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-content">
+            <span class="badge">✨ AI Magic 2.0</span>
+            <h1 class="hero-title">Turn Photos into <span class="gradient-text">Love Stories</span></h1>
+            <p class="hero-subtitle">Upload two photos and let our AI weave a magical kissing scene. No video editing skills required.</p>
+            <div class="hero-cta">
+                <a href="#generator" class="btn btn-primary btn-glow">Create Video Now <i class="fa-solid fa-wand-magic-sparkles"></i></a>
+                <a href="#showcase" class="btn btn-ghost"><i class="fa-solid fa-play"></i> Watch Examples</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-value">10k+</span>
+                    <span class="stat-label">Videos Created</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">4.9/5</span>
+                    <span class="stat-label">User Rating</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-card card-1">
+                <div class="card-image-placeholder">Photo A</div>
+            </div>
+            <div class="floating-card card-2">
+                <div class="card-image-placeholder">Photo B</div>
+            </div>
+            <div class="heart-connector">
+                <i class="fa-solid fa-heart"></i>
+            </div>
+            <div class="floating-card card-result">
+                <div class="card-image-placeholder video-placeholder">
+                    <i class="fa-solid fa-circle-play"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="showcase" class="section showcase">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Magical Moments</h2>
+                <p class="section-desc">See what others are creating with KissVid AI.</p>
+            </div>
+            <div class="video-grid">
+                <!-- Placeholders for video examples -->
+                <div class="video-card">
+                    <div class="video-thumbnail"></div>
+                    <div class="video-info">
+                        <span>Sunset Kiss</span>
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail"></div>
+                    <div class="video-info">
+                        <span>Fantasy Forest</span>
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail"></div>
+                    <div class="video-info">
+                        <span>Cyberpunk Love</span>
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail"></div>
+                    <div class="video-info">
+                        <span>Wedding Dream</span>
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="generator" class="section generator-section">
+        <div class="container">
+            <div class="generator-card glass-panel">
+                <div class="stepper">
+                    <div class="step-item active" id="step-indicator-1">
+                        <div class="step-circle">1</div>
+                        <span class="step-label">Upload</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step-item" id="step-indicator-2">
+                        <div class="step-circle">2</div>
+                        <span class="step-label">Style</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step-item" id="step-indicator-3">
+                        <div class="step-circle">3</div>
+                        <span class="step-label">Result</span>
+                    </div>
+                </div>
+
+                <div class="generator-content">
+                    <!-- Step 1 Content -->
+                    <div id="step-1-content" class="step-content">
+                        <div class="upload-area">
+                            <div class="upload-box" id="drop-zone-1">
+                                <div class="upload-placeholder">
+                                    <div class="icon-circle">
+                                        <i class="fa-regular fa-user"></i>
+                                    </div>
+                                    <h3>First Person</h3>
+                                    <p>Drag & drop or click to upload</p>
+                                </div>
+                                <input type="file" hidden>
+                            </div>
+                            <div class="upload-connector">
+                                <i class="fa-solid fa-plus"></i>
+                            </div>
+                            <div class="upload-box" id="drop-zone-2">
+                                <div class="upload-placeholder">
+                                    <div class="icon-circle">
+                                        <i class="fa-regular fa-user"></i>
+                                    </div>
+                                    <h3>Second Person</h3>
+                                    <p>Drag & drop or click to upload</p>
+                                </div>
+                                <input type="file" hidden>
+                            </div>
+                        </div>
+
+                        <div class="generator-actions">
+                            <button class="btn btn-primary btn-lg btn-glow" id="btn-to-step-2">Continue to Style <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 Content -->
+                    <div id="step-2-content" class="step-content hidden">
+                        <div class="scene-grid">
+                            <div class="scene-card selected">
+                                <div class="scene-icon"><i class="fa-solid fa-city"></i></div>
+                                <div class="scene-name">Cyberpunk</div>
+                            </div>
+                            <div class="scene-card">
+                                <div class="scene-icon"><i class="fa-solid fa-sun"></i></div>
+                                <div class="scene-name">Sunset Beach</div>
+                            </div>
+                            <div class="scene-card">
+                                <div class="scene-icon"><i class="fa-solid fa-tree"></i></div>
+                                <div class="scene-name">Fantasy Forest</div>
+                            </div>
+                            <div class="scene-card">
+                                <div class="scene-icon"><i class="fa-solid fa-moon"></i></div>
+                                <div class="scene-name">Moonlight</div>
+                            </div>
+                            <div class="scene-card">
+                                <div class="scene-icon"><i class="fa-solid fa-umbrella-beach"></i></div>
+                                <div class="scene-name">Paris Rain</div>
+                            </div>
+                            <div class="scene-card">
+                                <div class="scene-icon"><i class="fa-solid fa-heart"></i></div>
+                                <div class="scene-name">Dreamy</div>
+                            </div>
+                        </div>
+
+                        <div class="custom-prompt-area">
+                            <label class="custom-prompt-label">Or describe your dream scene:</label>
+                            <textarea class="custom-input" placeholder="A romantic dinner under the stars on Mars..."></textarea>
+                        </div>
+
+                        <div class="generator-actions">
+                            <button class="btn btn-outline" id="btn-back-1">Back</button>
+                            <button class="btn btn-primary btn-lg btn-glow" id="btn-to-step-3">Generate Magic <i class="fa-solid fa-wand-magic-sparkles"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 Content -->
+                    <div id="step-3-content" class="step-content hidden">
+                        <div class="result-view">
+                            <div class="result-placeholder">
+                                <i class="fa-solid fa-circle-play"></i>
+                            </div>
+                            <div class="result-actions-group">
+                                <button class="btn btn-primary btn-glow"><i class="fa-solid fa-download"></i> Download Video</button>
+                                <button class="btn btn-outline"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                                <button class="btn btn-ghost" id="btn-restart">Create New</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="section pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Simple Pricing</h2>
+                <p class="section-desc">Choose the plan that fits your romance needs.</p>
+            </div>
+            <div class="pricing-cards">
+                <div class="pricing-card glass-panel">
+                    <div class="plan-header">
+                        <h3>Starter</h3>
+                        <div class="price">$9<span>/mo</span></div>
+                    </div>
+                    <ul class="features">
+                        <li><i class="fa-solid fa-check"></i> 10 Videos per month</li>
+                        <li><i class="fa-solid fa-check"></i> Standard Quality (720p)</li>
+                        <li><i class="fa-solid fa-check"></i> Standard Styles</li>
+                    </ul>
+                    <button class="btn btn-outline full-width">Choose Starter</button>
+                </div>
+
+                <div class="pricing-card glass-panel popular">
+                    <div class="popular-badge">Most Loved</div>
+                    <div class="plan-header">
+                        <h3>Pro Love</h3>
+                        <div class="price">$19<span>/mo</span></div>
+                    </div>
+                    <ul class="features">
+                        <li><i class="fa-solid fa-check"></i> 50 Videos per month</li>
+                        <li><i class="fa-solid fa-check"></i> HD Quality (1080p)</li>
+                        <li><i class="fa-solid fa-check"></i> Exclusive Styles</li>
+                        <li><i class="fa-solid fa-check"></i> Priority Generation</li>
+                    </ul>
+                    <button class="btn btn-primary full-width btn-glow">Choose Pro</button>
+                </div>
+
+                <div class="pricing-card glass-panel">
+                    <div class="plan-header">
+                        <h3>Ultimate</h3>
+                        <div class="price">$39<span>/mo</span></div>
+                    </div>
+                    <ul class="features">
+                        <li><i class="fa-solid fa-check"></i> Unlimited Videos</li>
+                        <li><i class="fa-solid fa-check"></i> 4K Quality</li>
+                        <li><i class="fa-solid fa-check"></i> Custom Scenarios</li>
+                        <li><i class="fa-solid fa-check"></i> API Access</li>
+                    </ul>
+                    <button class="btn btn-outline full-width">Choose Ultimate</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">KissVid<span class="dot">.</span></a>
+                    <p>Making the world a more romantic place, one pixel at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Contact Us</a>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 KissVid AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple mock interaction for the stepper
+        function goToStep(step) {
+            // Hide all contents
+            document.querySelectorAll('.step-content').forEach(el => el.classList.add('hidden'));
+            // Show target content
+            document.getElementById(`step-${step}-content`).classList.remove('hidden');
+
+            // Update indicators
+            for (let i = 1; i <= 3; i++) {
+                const indicator = document.getElementById(`step-indicator-${i}`);
+                indicator.classList.remove('active', 'completed');
+                if (i < step) indicator.classList.add('completed');
+                if (i === step) indicator.classList.add('active');
+            }
+
+            // Scroll to generator if needed
+            const generator = document.getElementById('generator');
+            // generator.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Event listeners
+        document.getElementById('btn-to-step-2').onclick = () => goToStep(2);
+        document.getElementById('btn-to-step-3').onclick = () => goToStep(3);
+        document.getElementById('btn-back-1').onclick = () => goToStep(1);
+        document.getElementById('btn-restart').onclick = () => goToStep(1);
+
+        // Scene selection mock
+        document.querySelectorAll('.scene-card').forEach(card => {
+            card.onclick = () => {
+                document.querySelectorAll('.scene-card').forEach(c => c.classList.remove('selected'));
+                card.classList.add('selected');
+            };
+        });
+    </script>
+</body>
+</html>
